@@ -1,0 +1,263 @@
+.blackgold-meta__intro {
+  margin: 0 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #dcdcde;
+}
+
+.blackgold-meta__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f1;
+}
+
+.blackgold-meta__row:last-child {
+  border-bottom: 0;
+}
+
+.blackgold-meta__label {
+  display: block;
+  flex: 0 0 180px;
+  padding-top: 6px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.blackgold-meta__control {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.blackgold-meta__control .description {
+  margin: 6px 0 0;
+}
+
+.blackgold-meta__input--narrow {
+  max-width: 220px;
+}
+
+#side-sortables .blackgold-meta__row,
+.postbox-container:not(:first-child) .blackgold-meta__row {
+  display: block;
+}
+
+#side-sortables .blackgold-meta__label,
+.postbox-container:not(:first-child) .blackgold-meta__label {
+  flex: none;
+  margin-bottom: 4px;
+  padding-top: 0;
+}
+
+#side-sortables .blackgold-meta__control input,
+#side-sortables .blackgold-meta__control textarea {
+  width: 100%;
+}
+
+.blackgold-repeater {
+  margin: 16px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid #dcdcde;
+}
+
+.blackgold-repeater__header {
+  margin-bottom: 8px;
+}
+
+.blackgold-repeater__header .blackgold-meta__label {
+  flex: none;
+  padding-top: 0;
+}
+
+.blackgold-repeater__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.blackgold-repeater__rows:empty {
+  display: none;
+}
+
+.blackgold-repeater__row {
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+}
+
+.blackgold-repeater__row:hover {
+  border-color: #c3c4c7;
+}
+
+.blackgold-repeater__handle {
+  display: flex;
+  flex: 0 0 32px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: #8c8f94;
+  cursor: grab;
+  user-select: none;
+  border-radius: 3px;
+  background: #f6f7f7;
+}
+
+.blackgold-repeater__handle:hover {
+  color: #2271b1;
+  background: #f0f0f1;
+}
+
+.blackgold-repeater__handle .dashicons {
+  width: 20px;
+  height: 20px;
+  font-size: 20px;
+}
+
+.blackgold-repeater__number {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.blackgold-repeater__fields {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-width: 0;
+}
+
+.blackgold-repeater__field {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.blackgold-repeater__field--narrow {
+  flex: 0 1 160px;
+}
+
+.blackgold-repeater__field .blackgold-meta__label {
+  flex: none;
+  padding-top: 0;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #50575e;
+  text-transform: lowercase;
+}
+
+.blackgold-repeater__field input,
+.blackgold-repeater__field textarea {
+  width: 100%;
+  max-width: none;
+}
+
+.blackgold-repeater__field .description {
+  margin: 4px 0 0;
+  font-size: 12px;
+}
+
+.blackgold-repeater__remove {
+  display: flex;
+  flex: 0 0 28px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: #8c8f94;
+  text-decoration: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.blackgold-repeater__remove:hover,
+.blackgold-repeater__remove:focus {
+  color: #b32d2e;
+  background: #fcf0f1;
+}
+
+.blackgold-repeater__remove .dashicons {
+  width: 20px;
+  height: 20px;
+  font-size: 20px;
+}
+
+.blackgold-repeater__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #dcdcde;
+}
+
+.blackgold-repeater__actions .button-primary {
+  min-width: 160px;
+  text-align: center;
+}
+
+.blackgold-repeater__row.ui-sortable-helper {
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.14);
+  border-color: #2271b1;
+}
+
+.blackgold-repeater__placeholder {
+  height: 64px;
+  margin-bottom: 8px;
+  background: #f0f6fc;
+  border: 1px dashed #2271b1;
+  border-radius: 4px;
+}
+
+.blackgold-repeater__row.is-dragging .blackgold-repeater__handle {
+  cursor: grabbing;
+}
+
+.blackgold-meta[data-template][hidden] {
+  display: none;
+}
+
+@media screen and (max-width: 782px) {
+  .blackgold-meta__row {
+    display: block;
+  }
+
+  .blackgold-meta__label {
+    flex: none;
+    margin-bottom: 4px;
+    padding-top: 0;
+  }
+
+  .blackgold-repeater__field,
+  .blackgold-repeater__field--narrow {
+    flex: 1 1 100%;
+  }
+
+  .blackgold-repeater__actions .button-primary {
+    width: 100%;
+  }
+}
+
+.blackgold-demo__intro,
+.blackgold-demo__list {
+  max-width: 46em;
+}
+
+.blackgold-demo__cli {
+  max-width: 46em;
+  padding: 12px;
+  overflow-x: auto;
+  background: #f6f7f7;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+}
+
+.blackgold-demo__cli code {
+  padding: 0;
+  background: none;
+}

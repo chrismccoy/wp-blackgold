@@ -1,0 +1,11 @@
+# Build tooling — not required to run the theme.
+node_modules/
+package-lock.json
+
+# Editor and OS noise.
+.DS_Store
+Thumbs.db
+*.log
+
+# The compiled stylesheet IS required at runtime and must be committed:
+# assets/css/theme.css
